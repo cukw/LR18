@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T18:11:38 MSK" name="DemoQA Tests" finished-at="2026-02-03T18:12:08 MSK" duration-ms="30518">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T18:11:38 MSK" name="Elements Tests" finished-at="2026-02-03T18:11:52 MSK" duration-ms="14098">
+      <class name="tests.ButtonsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:42 MSK" name="setUp" finished-at="2026-02-03T18:11:44 MSK" duration-ms="1632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldClickMe()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:44 MSK" name="shouldClickMe" finished-at="2026-02-03T18:11:45 MSK" duration-ms="667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldClickMe -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:45 MSK" name="tearDown" finished-at="2026-02-03T18:11:45 MSK" duration-ms="236" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldClickMe status=SUCCESS method=ButtonsTest.shouldClickMe()[pri:0, instance:tests.ButtonsTest@3b08f438] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:45 MSK" name="setUp" finished-at="2026-02-03T18:11:46 MSK" duration-ms="1593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldDoubleClick()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:46 MSK" name="shouldDoubleClick" finished-at="2026-02-03T18:11:48 MSK" duration-ms="1668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldDoubleClick -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:48 MSK" name="tearDown" finished-at="2026-02-03T18:11:48 MSK" duration-ms="230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldDoubleClick status=SUCCESS method=ButtonsTest.shouldDoubleClick()[pri:0, instance:tests.ButtonsTest@3b08f438] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:48 MSK" name="setUp" finished-at="2026-02-03T18:11:50 MSK" duration-ms="1514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldRightClick()[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:50 MSK" name="shouldRightClick" finished-at="2026-02-03T18:11:51 MSK" duration-ms="1645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldRightClick -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ButtonsTest@3b08f438]" started-at="2026-02-03T18:11:51 MSK" name="tearDown" finished-at="2026-02-03T18:11:52 MSK" duration-ms="234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldRightClick status=SUCCESS method=ButtonsTest.shouldRightClick()[pri:0, instance:tests.ButtonsTest@3b08f438] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ButtonsTest -->
+      <class name="tests.TextBoxTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@52a70627]" started-at="2026-02-03T18:11:38 MSK" name="setUp" finished-at="2026-02-03T18:11:41 MSK" duration-ms="2937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldFillTextBoxForm()[pri:0, instance:tests.TextBoxTest@52a70627]" started-at="2026-02-03T18:11:41 MSK" name="shouldFillTextBoxForm" finished-at="2026-02-03T18:11:42 MSK" duration-ms="1123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldFillTextBoxForm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@52a70627]" started-at="2026-02-03T18:11:42 MSK" name="tearDown" finished-at="2026-02-03T18:11:42 MSK" duration-ms="300" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldFillTextBoxForm status=SUCCESS method=TextBoxTest.shouldFillTextBoxForm()[pri:0, instance:tests.TextBoxTest@52a70627] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TextBoxTest -->
+    </test> <!-- Elements Tests -->
+    <test started-at="2026-02-03T18:11:52 MSK" name="Alerts and Windows Tests" finished-at="2026-02-03T18:12:08 MSK" duration-ms="16403">
+      <class name="tests.BrowserWindowsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:11:59 MSK" name="setUp" finished-at="2026-02-03T18:12:01 MSK" duration-ms="1562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldOpenNewTab()[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:12:01 MSK" name="shouldOpenNewTab" finished-at="2026-02-03T18:12:03 MSK" duration-ms="2603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldOpenNewTab -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:12:03 MSK" name="tearDown" finished-at="2026-02-03T18:12:04 MSK" duration-ms="267" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldOpenNewTab status=SUCCESS method=BrowserWindowsTest.shouldOpenNewTab()[pri:0, instance:tests.BrowserWindowsTest@719843e5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:12:04 MSK" name="setUp" finished-at="2026-02-03T18:12:05 MSK" duration-ms="1557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldOpenNewWindow()[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:12:05 MSK" name="shouldOpenNewWindow" finished-at="2026-02-03T18:12:08 MSK" duration-ms="2679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldOpenNewWindow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.BrowserWindowsTest@719843e5]" started-at="2026-02-03T18:12:08 MSK" name="tearDown" finished-at="2026-02-03T18:12:08 MSK" duration-ms="238" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldOpenNewWindow status=SUCCESS method=BrowserWindowsTest.shouldOpenNewWindow()[pri:0, instance:tests.BrowserWindowsTest@719843e5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.BrowserWindowsTest -->
+      <class name="tests.AlertsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:52 MSK" name="setUp" finished-at="2026-02-03T18:11:53 MSK" duration-ms="1614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldAcceptAlert()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:53 MSK" name="shouldAcceptAlert" finished-at="2026-02-03T18:11:54 MSK" duration-ms="668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:54 MSK" name="tearDown" finished-at="2026-02-03T18:11:54 MSK" duration-ms="258" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptAlert status=SUCCESS method=AlertsTest.shouldAcceptAlert()[pri:0, instance:tests.AlertsTest@73044cdf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:54 MSK" name="setUp" finished-at="2026-02-03T18:11:56 MSK" duration-ms="1570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldAcceptConfirmDialog()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:56 MSK" name="shouldAcceptConfirmDialog" finished-at="2026-02-03T18:11:56 MSK" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptConfirmDialog -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:56 MSK" name="tearDown" finished-at="2026-02-03T18:11:57 MSK" duration-ms="264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptConfirmDialog status=SUCCESS method=AlertsTest.shouldAcceptConfirmDialog()[pri:0, instance:tests.AlertsTest@73044cdf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:57 MSK" name="setUp" finished-at="2026-02-03T18:11:58 MSK" duration-ms="1592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldFillAndAcceptPrompt()[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:58 MSK" name="shouldFillAndAcceptPrompt" finished-at="2026-02-03T18:11:59 MSK" duration-ms="675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldFillAndAcceptPrompt -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@73044cdf]" started-at="2026-02-03T18:11:59 MSK" name="tearDown" finished-at="2026-02-03T18:11:59 MSK" duration-ms="250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldFillAndAcceptPrompt status=SUCCESS method=AlertsTest.shouldFillAndAcceptPrompt()[pri:0, instance:tests.AlertsTest@73044cdf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AlertsTest -->
+    </test> <!-- Alerts and Windows Tests -->
+  </suite> <!-- DemoQA Tests -->
+</testng-results>
