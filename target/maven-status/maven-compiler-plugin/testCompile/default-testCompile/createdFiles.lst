@@ -1,0 +1,13 @@
+pages\BasePage.class
+tests\TextBoxTest.class
+pages\BrowserWindowsPage.class
+tests\BaseTest.class
+pages\AlertsPage.class
+pages\TextBoxPage.class
+tests\UploadDownloadTest.class
+utils\Attachments.class
+pages\ButtonsPage.class
+tests\BrowserWindowsTest.class
+pages\UploadDownloadPage.class
+tests\ButtonsTest.class
+tests\AlertsTest.class
